@@ -1,0 +1,59 @@
+{
+  "fixed_asset_band_shares": {
+    "le_3m": 0.16140536992905807,
+    "3m_1y": 0.16081579128259657,
+    "gt_1y": 0.6777788387883453
+  },
+  "floating_asset_band_shares": {
+    "floating_le_3m": 0.9672175425013273,
+    "floating_3m_1y": 0.032782457498672674
+  },
+  "fixed_share_of_interest_bearing_assets": 0.4330423624202956,
+  "fixed_loan_share": 0.2476422601872157,
+  "loan_bullet_share": 0.4773329717270079,
+  "floating_reset_3m_weight": 0.9562900566684364,
+  "loan_maturity_bands": [
+    {
+      "lo_years": 0.0027397260273972603,
+      "hi_years": 0.08333333333333333,
+      "weight": 0.06339367167643438
+    },
+    {
+      "lo_years": 0.08333333333333333,
+      "hi_years": 0.25,
+      "weight": 0.08791677347101597
+    },
+    {
+      "lo_years": 0.25,
+      "hi_years": 1.0,
+      "weight": 0.2512566587688089
+    },
+    {
+      "lo_years": 1.0,
+      "hi_years": 5.0,
+      "weight": 0.26231090014189123
+    },
+    {
+      "lo_years": 5.0,
+      "hi_years": 20.0,
+      "weight": 0.33512199594184955
+    }
+  ],
+  "td_maturity_bands": [
+    {
+      "lo_years": 0.0027397260273972603,
+      "hi_years": 0.25,
+      "weight": 0.9588359479442258
+    },
+    {
+      "lo_years": 0.25,
+      "hi_years": 1.0,
+      "weight": 0.039049309007837395
+    },
+    {
+      "lo_years": 1.0,
+      "hi_years": 5.0,
+      "weight": 0.00211474304793685
+    }
+  ]
+}

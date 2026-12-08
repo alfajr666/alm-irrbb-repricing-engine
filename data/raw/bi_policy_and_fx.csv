@@ -1,0 +1,8 @@
+item,value,unit,as_of,note
+BI_Rate,6.00,percent,2026-11-18,RDG 17-18 Nov 2026 raised by 25 bps from 5.75
+Deposit_Facility,5.25,percent,2026-11-18,
+Lending_Facility,6.75,percent,2026-11-18,
+JISDOR_USDIDR,18392,idr_per_usd,2026-11-30,
+JISDOR_USDIDR,18375,idr_per_usd,2026-11-27,
+SRBI_3M_secondary_weighted_avg,6.48,percent,2026-11-30,Kurva Imbal Hasil Transaksi Pasar Uang
+Repo_1M_secondary_weighted_avg,6.50,percent,2026-11-30,same

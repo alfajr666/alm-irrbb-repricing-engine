@@ -1,0 +1,33 @@
+{
+  "properties": {
+    "entity": {
+      "title": "Entity",
+      "type": "string"
+    },
+    "currency_block": {
+      "title": "Currency Block",
+      "type": "string"
+    },
+    "measure": {
+      "title": "Measure",
+      "type": "string"
+    },
+    "scenario": {
+      "title": "Scenario",
+      "type": "string"
+    },
+    "value_loss_positive_idr_bn": {
+      "title": "Value Loss Positive Idr Bn",
+      "type": "number"
+    }
+  },
+  "required": [
+    "entity",
+    "currency_block",
+    "measure",
+    "scenario",
+    "value_loss_positive_idr_bn"
+  ],
+  "title": "DisclosedIRRBB",
+  "type": "object"
+}

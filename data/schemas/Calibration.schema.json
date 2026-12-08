@@ -1,0 +1,73 @@
+{
+  "$defs": {
+    "Band": {
+      "properties": {
+        "lo_years": {
+          "minimum": 0,
+          "title": "Lo Years",
+          "type": "number"
+        },
+        "hi_years": {
+          "exclusiveMinimum": 0,
+          "title": "Hi Years",
+          "type": "number"
+        },
+        "weight": {
+          "exclusiveMinimum": 0,
+          "title": "Weight",
+          "type": "number"
+        }
+      },
+      "required": [
+        "lo_years",
+        "hi_years",
+        "weight"
+      ],
+      "title": "Band",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "fixed_loan_share": {
+      "exclusiveMaximum": 1,
+      "exclusiveMinimum": 0,
+      "title": "Fixed Loan Share",
+      "type": "number"
+    },
+    "loan_bullet_share": {
+      "exclusiveMaximum": 1,
+      "exclusiveMinimum": 0,
+      "title": "Loan Bullet Share",
+      "type": "number"
+    },
+    "floating_reset_3m_weight": {
+      "exclusiveMaximum": 1,
+      "exclusiveMinimum": 0,
+      "title": "Floating Reset 3M Weight",
+      "type": "number"
+    },
+    "loan_maturity_bands": {
+      "items": {
+        "$ref": "#/$defs/Band"
+      },
+      "title": "Loan Maturity Bands",
+      "type": "array"
+    },
+    "td_maturity_bands": {
+      "items": {
+        "$ref": "#/$defs/Band"
+      },
+      "title": "Td Maturity Bands",
+      "type": "array"
+    }
+  },
+  "required": [
+    "fixed_loan_share",
+    "loan_bullet_share",
+    "floating_reset_3m_weight",
+    "loan_maturity_bands",
+    "td_maturity_bands"
+  ],
+  "title": "Calibration",
+  "type": "object"
+}

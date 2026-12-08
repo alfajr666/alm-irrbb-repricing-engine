@@ -1,0 +1,52 @@
+item,note_ref,currency,amount_idr_mn,source_section
+cash,4,all,19028152,Consolidated statement of financial position p1-4
+current_account_bank_indonesia,5,all,53316577,same
+current_account_other_banks,6,all,10523310,same
+placements_bi_and_other_banks,7,all,38668422,same
+financial_assets_fvtpl,8,all,21844448,same
+securities_purchased_under_resale_agreements,11,all,5499891,same
+investment_securities,14,all,374147648,same
+loans_net,12,all,1008546584,same
+total_assets,,all,1641511008,same
+deposits_from_customers_total,19,all,1285735711,same
+sharia_deposits,,all,5124775,same
+deposits_from_other_banks,19,all,4033482,same
+securities_sold_under_repurchase_agreements,"11,14,46",all,613466,same
+debt_securities_issued,24,all,199332,same
+borrowings,21,all,813457,same
+subordinated_bonds,24,all,65000,same
+total_liabilities,,all,1347068280,same
+temporary_syirkah_deposits,,all,10781693,same
+total_equity,,all,283661035,same
+loans_working_capital,12,all,476162017,Note 12 by type
+loans_investment,12,all,388129256,Note 12 by type
+loans_consumer,12,all,151925077,Note 12 by type
+loans_credit_card,12,all,19998623,Note 12 by type
+loans_employee,12,all,3228496,Note 12 by type
+loans_gross_total,12,all,1039443469,Note 12 by type
+loans_gross,12,IDR,984142252,Note 12 by currency
+loans_gross,12,FX,55301217,Note 12 by currency
+investment_securities_by_currency,14,IDR,363500249,Note 14 by currency
+investment_securities_by_currency,14,FX,10647399,Note 14 by currency
+giro,19,IDR,394732457,Note 19a
+giro,19,FX,64479507,Note 19a
+tabungan_savings,19,IDR,602636231,Note 19a
+tabungan_savings,19,FX,34665809,Note 19a
+time_deposits,19,IDR,169608770,Note 19a
+time_deposits,19,FX,19612937,Note 19a
+sec_ac_govbond_recap,14,all,2045043,Note 14 amortised cost
+sec_ac_govbond_non_recap,14,all,158969441,Note 14 amortised cost
+sec_ac_sukuk,14,all,41751938,Note 14 amortised cost
+sec_ac_mutual_fund,14,all,247500,Note 14 amortised cost
+sec_ac_corporate_bonds,14,all,5720674,Note 14 amortised cost
+sec_ac_money_market,14,all,299675,Note 14 amortised cost
+sec_ac_bi_securities,14,all,70442580,Note 14 amortised cost (label: Sekuritas Rupiah dan Valas Bank Indonesia)
+sec_ac_others,14,all,2860,Note 14 amortised cost
+sec_fvoci_govbond_non_recap,14,all,27452367,Note 14 FVOCI
+sec_fvoci_bi_sukuk,14,all,108802,Note 14 FVOCI
+sec_fvoci_sukuk,14,all,15247501,Note 14 FVOCI
+sec_fvoci_mutual_fund,14,all,23984904,Note 14 FVOCI
+sec_fvoci_corporate_bonds,14,all,26634776,Note 14 FVOCI
+sec_fvoci_shares,14,all,606646,Note 14 FVOCI
+sec_fvoci_bi_securities,14,all,581924,Note 14 FVOCI
+sec_fvoci_others,14,all,51017,Note 14 FVOCI

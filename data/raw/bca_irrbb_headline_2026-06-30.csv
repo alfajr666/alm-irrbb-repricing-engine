@@ -1,0 +1,9 @@
+entity,measure,max_loss_idr_mn,tier1_or_projected_income_idr_mn,ratio_pct
+Individual,EVE_combined,10230774,247895693,4.13
+Individual,NII_combined,1600154,85957427,1.86
+Consolidated,EVE_combined,13761956,262698408,5.24
+Consolidated,NII_combined,2216850,88330685,2.51
+Consolidated,EVE_idr_only,13761956,262698408,5.24
+Consolidated,EVE_usd_only,2893270,262698408,1.10
+Consolidated,NII_idr_only,2216850,88330685,2.51
+Consolidated,NII_usd_only,705754,88330685,0.80

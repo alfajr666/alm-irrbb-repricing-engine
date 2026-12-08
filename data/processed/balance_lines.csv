@@ -1,0 +1,21 @@
+key,ccy,side,amount_idr_bn,source_items
+loans_idr,IDR,A,984142.252,"Note 12 gross loans, Rupiah"
+loans_usd,USD,A,55301.217,"Note 12 gross loans, FX"
+sec_govt_sukuk_idr,IDR,A,238088.4759808977,Note 14 sec_govt_sukuk scaled to the Rupiah share
+sec_corporate_idr,IDR,A,31369.05993778936,Note 14 sec_corporate scaled to the Rupiah share
+sec_bi_idr,IDR,A,68859.24699015962,Note 14 sec_bi scaled to the Rupiah share
+sec_money_market_idr,IDR,A,290.5390911533305,Note 14 sec_money_market scaled to the Rupiah share
+sec_usd,USD,A,10647.399,"Note 14 investment securities, FX"
+resale_idr,IDR,A,5499.891,
+liquid_pool_usd,USD,A,52809.637,plug: FX deposits - FX loans - FX securities
+liquid_pool_idr,IDR,A,49698.67199999999,pool total less USD plug
+giro_idr,IDR,L,394732.457,"Note 19a giro, Rupiah"
+giro_usd,USD,L,64479.507,"Note 19a giro, FX"
+savings_idr,IDR,L,602636.231,"Note 19a tabungan_savings, Rupiah"
+savings_usd,USD,L,34665.809,"Note 19a tabungan_savings, FX"
+td_idr,IDR,L,169608.77,"Note 19a time_deposits, Rupiah"
+td_usd,USD,L,19612.937,"Note 19a time_deposits, FX"
+deposits_other_banks_idr,IDR,L,4033.482,
+repo_idr,IDR,L,613.466,
+borrowings_idr,IDR,L,813.457,
+debt_issued_idr,IDR,L,264.332,debt securities issued + subordinated bonds

@@ -1,0 +1,21 @@
+table,side,band,amount_idr_mn,source_section
+repricing_gap,asset,floating_le_3m,827418070,Section d.ii p.133 (earlier of contractual repricing or maturity)
+repricing_gap,asset,floating_3m_1y,28044154,same
+repricing_gap,asset,fixed_le_3m,105462628,same
+repricing_gap,asset,fixed_3m_1y,105077396,same
+repricing_gap,asset,fixed_gt_1y,442862202,same
+repricing_gap,asset,non_interest_bearing,31384114,same
+repricing_gap,liability,floating_le_3m,1100527129,same
+repricing_gap,liability,floating_3m_1y,0,same
+repricing_gap,liability,fixed_le_3m,183091454,same
+repricing_gap,liability,fixed_3m_1y,7456536,same
+repricing_gap,liability,fixed_gt_1y,403814,same
+repricing_gap,liability,non_interest_bearing,17457473,same
+loan_maturity,asset,le_1m,65894138,Note 42 pp.139-140 (gross loans by contractual remaining maturity)
+loan_maturity,asset,1m_3m,91384516,same
+loan_maturity,asset,3m_1y,261167093,same
+loan_maturity,asset,1y_5y,272657352,same
+loan_maturity,asset,gt_5y,348340370,same
+deposit_maturity,liability,le_1m,1250904421,Note 42 customer deposits by contractual maturity
+deposit_maturity,liability,1m_3m,27842001,same
+deposit_maturity,liability,3m_1y,6989289,same

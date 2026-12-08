@@ -1,0 +1,50 @@
+{
+  "properties": {
+    "as_of": {
+      "title": "As Of",
+      "type": "string"
+    },
+    "jisdor_idr_per_usd": {
+      "exclusiveMinimum": 1000,
+      "title": "Jisdor Idr Per Usd",
+      "type": "number"
+    },
+    "bi_rate_dec": {
+      "exclusiveMaximum": 0.3,
+      "exclusiveMinimum": 0,
+      "title": "Bi Rate Dec",
+      "type": "number"
+    },
+    "tier1_idr_bn": {
+      "exclusiveMinimum": 0,
+      "title": "Tier1 Idr Bn",
+      "type": "number"
+    },
+    "tier1_idr_bn_2026_06_30": {
+      "exclusiveMinimum": 0,
+      "title": "Tier1 Idr Bn 2026 06 30",
+      "type": "number"
+    },
+    "usd_liquid_pool_idr_bn": {
+      "exclusiveMinimum": 0,
+      "title": "Usd Liquid Pool Idr Bn",
+      "type": "number"
+    },
+    "idr_liquid_pool_idr_bn": {
+      "exclusiveMinimum": 0,
+      "title": "Idr Liquid Pool Idr Bn",
+      "type": "number"
+    }
+  },
+  "required": [
+    "as_of",
+    "jisdor_idr_per_usd",
+    "bi_rate_dec",
+    "tier1_idr_bn",
+    "tier1_idr_bn_2026_06_30",
+    "usd_liquid_pool_idr_bn",
+    "idr_liquid_pool_idr_bn"
+  ],
+  "title": "Macro",
+  "type": "object"
+}

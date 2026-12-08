@@ -1,0 +1,34 @@
+{
+  "properties": {
+    "key": {
+      "title": "Key",
+      "type": "string"
+    },
+    "ccy": {
+      "title": "Ccy",
+      "type": "string"
+    },
+    "side": {
+      "title": "Side",
+      "type": "string"
+    },
+    "amount_idr_bn": {
+      "exclusiveMinimum": 0,
+      "title": "Amount Idr Bn",
+      "type": "number"
+    },
+    "source_items": {
+      "title": "Source Items",
+      "type": "string"
+    }
+  },
+  "required": [
+    "key",
+    "ccy",
+    "side",
+    "amount_idr_bn",
+    "source_items"
+  ],
+  "title": "BalanceLine",
+  "type": "object"
+}

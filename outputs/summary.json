@@ -1,0 +1,1462 @@
+{
+  "project": "alm-irrbb-repricing-engine",
+  "as_of": "2026-11-30",
+  "generated_at": "2026-12-08T03:27:33+00:00",
+  "units": {
+    "idr": "IDR bn",
+    "usd": "USD mn",
+    "rates": "decimal"
+  },
+  "data_gaps": [
+    "BCA's latest IRRBB disclosure is as of 2026-06-30 (consolidated IRRBB is semiannual); the balance sheet and Tier 1 are 2026-09-30. The calibration and comparison mix the two dates.",
+    "IDR short-end nodes (3M, 6M) are SRBI yields used as money-market proxies; the 6M node is the 2026-11-20 auction (not 2026-11-30). 1Y-30Y par yields are a secondary reprint of the PHEI IGSYC curve at the 2026-11-30 close.",
+    "Currency split of placements, current accounts and the USD funding gap is not disclosed; the USD liquid pool is a derived plug.",
+    "No securities maturity ladder, retail/wholesale deposit split or hedge book was retrievable; three behavioural parameters per currency are fitted to BCA's disclosed IRRBB (docs/DECISIONS.md).",
+    "IndONIA at 2026-11-30 was not published on the BI page retrieved; not needed by the engine."
+  ],
+  "bank": {
+    "name": "PT Bank Central Asia Tbk (consolidated)",
+    "calibration": "balance sheet 2026-09-30 (Notes 12, 14, 19, 42, repricing table); IRRBB disclosure 2026-06-30; Tier 1 2026-09-30",
+    "tier1_idr_bn": 275068.739,
+    "jisdor_idr_per_usd": 18392.0,
+    "balance_sheet_modelled_idr_bn": {
+      "IDR": {
+        "assets": 1377948.137,
+        "liabilities": 1172702.195
+      },
+      "USD": {
+        "assets": 6457.060297955634,
+        "liabilities": 6457.060297955633
+      }
+    },
+    "n_contracts": 11904
+  },
+  "shock_sizes_bp": {
+    "IDR": {
+      "parallel": 400.0,
+      "short": 500.0,
+      "long": 350.00000000000006
+    },
+    "USD": {
+      "parallel": 200.0,
+      "short": 300.0,
+      "long": 150.0
+    }
+  },
+  "curve_inputs": {
+    "IDR": {
+      "as_of": "2026-11-30",
+      "note": "PHEI IGSYC par yields 1Y-30Y (2026-11-30); SRBI 3M/6M proxies",
+      "zero_cc_pct": {
+        "1": 6.575028665309452,
+        "5": 7.534062165644547,
+        "10": 7.661435571979289,
+        "20": 7.63721902476385
+      }
+    },
+    "USD": {
+      "as_of": "2026-11-30",
+      "zero_cc_pct": {
+        "1": 4.5971380313569625,
+        "5": 4.707033334837797,
+        "10": 4.898561840340428,
+        "20": 5.473973734173984
+      }
+    },
+    "bi_rate": {
+      "value": 0.06,
+      "date": "2026-11-18"
+    }
+  },
+  "repricing_gap": {
+    "IDR": [
+      {
+        "bucket": "Overnight",
+        "assets": 65667.75440396795,
+        "liabilities": 727559.2047535258,
+        "gap": -661891.4503495578,
+        "cumulative_gap": -661891.4503495578
+      },
+      {
+        "bucket": ">O/N-1M",
+        "assets": 277285.32942281687,
+        "liabilities": 61413.14492924301,
+        "gap": 215872.18449357385,
+        "cumulative_gap": -446019.26585598395
+      },
+      {
+        "bucket": ">1M-3M",
+        "assets": 530397.4984177205,
+        "liabilities": 106571.02387637366,
+        "gap": 423826.4745413469,
+        "cumulative_gap": -22192.791314637056
+      },
+      {
+        "bucket": ">3M-6M",
+        "assets": 48789.695507218894,
+        "liabilities": 2036.5935932315995,
+        "gap": 46753.101913987295,
+        "cumulative_gap": 24560.31059935024
+      },
+      {
+        "bucket": ">6M-9M",
+        "assets": 39885.4790030606,
+        "liabilities": 2617.5039050158975,
+        "gap": 37267.975098044706,
+        "cumulative_gap": 61828.285697394946
+      },
+      {
+        "bucket": ">9M-1Y",
+        "assets": 35833.23864131151,
+        "liabilities": 2072.22972890916,
+        "gap": 33761.00891240235,
+        "cumulative_gap": 95589.2946097973
+      },
+      {
+        "bucket": ">1Y-1.5Y",
+        "assets": 236118.94098143795,
+        "liabilities": 26809.815340262274,
+        "gap": 209309.12564117566,
+        "cumulative_gap": 304898.42025097297
+      },
+      {
+        "bucket": ">1.5Y-2Y",
+        "assets": 39562.35787530439,
+        "liabilities": 26809.815340262274,
+        "gap": 12752.542535042117,
+        "cumulative_gap": 317650.96278601506
+      },
+      {
+        "bucket": ">2Y-3Y",
+        "assets": 18988.514850823412,
+        "liabilities": 53940.978895520464,
+        "gap": -34952.46404469705,
+        "cumulative_gap": 282698.498741318
+      },
+      {
+        "bucket": ">3Y-4Y",
+        "assets": 12687.999457702164,
+        "liabilities": 53664.58595978162,
+        "gap": -40976.58650207946,
+        "cumulative_gap": 241721.91223923856
+      },
+      {
+        "bucket": ">4Y-5Y",
+        "assets": 10209.288804218395,
+        "liabilities": 53786.786632448115,
+        "gap": -43577.49782822972,
+        "cumulative_gap": 198144.41441100882
+      },
+      {
+        "bucket": ">5Y-6Y",
+        "assets": 7588.378306083631,
+        "liabilities": 36630.78335281141,
+        "gap": -29042.40504672778,
+        "cumulative_gap": 169102.00936428105
+      },
+      {
+        "bucket": ">6Y-7Y",
+        "assets": 6307.192262416071,
+        "liabilities": 18789.728692614768,
+        "gap": -12482.536430198697,
+        "cumulative_gap": 156619.47293408235
+      },
+      {
+        "bucket": ">7Y-8Y",
+        "assets": 5231.492066962992,
+        "liabilities": 0.0,
+        "gap": 5231.492066962992,
+        "cumulative_gap": 161850.96500104535
+      },
+      {
+        "bucket": ">8Y-9Y",
+        "assets": 3495.5003066749337,
+        "liabilities": 0.0,
+        "gap": 3495.5003066749337,
+        "cumulative_gap": 165346.46530772027
+      },
+      {
+        "bucket": ">9Y-10Y",
+        "assets": 3652.0818924219275,
+        "liabilities": 0.0,
+        "gap": 3652.0818924219275,
+        "cumulative_gap": 168998.5472001422
+      },
+      {
+        "bucket": ">10Y-15Y",
+        "assets": 20681.665299391367,
+        "liabilities": 0.0,
+        "gap": 20681.665299391367,
+        "cumulative_gap": 189680.21249953358
+      },
+      {
+        "bucket": ">15Y-20Y",
+        "assets": 15565.729500467225,
+        "liabilities": 0.0,
+        "gap": 15565.729500467225,
+        "cumulative_gap": 205245.9420000008
+      },
+      {
+        "bucket": ">20Y",
+        "assets": 0.0,
+        "liabilities": 0.0,
+        "gap": 0.0,
+        "cumulative_gap": 205245.9420000008
+      }
+    ],
+    "USD": [
+      {
+        "bucket": "Overnight",
+        "assets": 2900.246826903655,
+        "liabilities": 1979.1719284694016,
+        "gap": 921.0748984342533,
+        "cumulative_gap": 921.0748984342533
+      },
+      {
+        "bucket": ">O/N-1M",
+        "assets": 785.3192755941899,
+        "liabilities": 329.85321476129934,
+        "gap": 455.46606083289055,
+        "cumulative_gap": 1376.540959267144
+      },
+      {
+        "bucket": ">1M-3M",
+        "assets": 1628.843788397948,
+        "liabilities": 692.6342276248134,
+        "gap": 936.2095607731345,
+        "cumulative_gap": 2312.7505200402784
+      },
+      {
+        "bucket": ">3M-6M",
+        "assets": 112.6649652649,
+        "liabilities": 16.493455172567977,
+        "gap": 96.17151009233203,
+        "cumulative_gap": 2408.9220301326104
+      },
+      {
+        "bucket": ">6M-9M",
+        "assets": 108.23506372136656,
+        "liabilities": 1.9153407829850142,
+        "gap": 106.31972293838155,
+        "cumulative_gap": 2515.2417530709918
+      },
+      {
+        "bucket": ">9M-1Y",
+        "assets": 77.81568962490405,
+        "liabilities": 23.232767629932408,
+        "gap": 54.58292199497164,
+        "cumulative_gap": 2569.824675065963
+      },
+      {
+        "bucket": ">1Y-1.5Y",
+        "assets": 492.8559191362592,
+        "liabilities": 312.1355283611837,
+        "gap": 180.72039077507554,
+        "cumulative_gap": 2750.5450658410386
+      },
+      {
+        "bucket": ">1.5Y-2Y",
+        "assets": 21.686814293023847,
+        "liabilities": 312.1355283611837,
+        "gap": -290.4487140681598,
+        "cumulative_gap": 2460.0963517728787
+      },
+      {
+        "bucket": ">2Y-3Y",
+        "assets": 64.55034633313055,
+        "liabilities": 624.2710567223673,
+        "gap": -559.7207103892368,
+        "cumulative_gap": 1900.3756413836418
+      },
+      {
+        "bucket": ">3Y-4Y",
+        "assets": 41.660845767048706,
+        "liabilities": 625.3263840472516,
+        "gap": -583.6655382802029,
+        "cumulative_gap": 1316.710103103439
+      },
+      {
+        "bucket": ">4Y-5Y",
+        "assets": 33.94810731787413,
+        "liabilities": 625.4708578321488,
+        "gap": -591.5227505142747,
+        "cumulative_gap": 725.1873525891643
+      },
+      {
+        "bucket": ">5Y-6Y",
+        "assets": 15.440297206988541,
+        "liabilities": 535.8960496841347,
+        "gap": -520.4557524771461,
+        "cumulative_gap": 204.7316001120182
+      },
+      {
+        "bucket": ">6Y-7Y",
+        "assets": 20.644740217209065,
+        "liabilities": 259.85008673446794,
+        "gap": -239.20534651725887,
+        "cumulative_gap": -34.47374640524066
+      },
+      {
+        "bucket": ">7Y-8Y",
+        "assets": 17.74924405144007,
+        "liabilities": 118.67387177189589,
+        "gap": -100.92462772045582,
+        "cumulative_gap": -135.39837412569648
+      },
+      {
+        "bucket": ">8Y-9Y",
+        "assets": 15.89050011377868,
+        "liabilities": 0.0,
+        "gap": 15.89050011377868,
+        "cumulative_gap": -119.50787401191779
+      },
+      {
+        "bucket": ">9Y-10Y",
+        "assets": 10.90830046474424,
+        "liabilities": 0.0,
+        "gap": 10.90830046474424,
+        "cumulative_gap": -108.59957354717355
+      },
+      {
+        "bucket": ">10Y-15Y",
+        "assets": 50.48226653623157,
+        "liabilities": 0.0,
+        "gap": 50.48226653623157,
+        "cumulative_gap": -58.11730701094198
+      },
+      {
+        "bucket": ">15Y-20Y",
+        "assets": 58.11730701094427,
+        "liabilities": 0.0,
+        "gap": 58.11730701094427,
+        "cumulative_gap": 2.2950530365051236e-12
+      },
+      {
+        "bucket": ">20Y",
+        "assets": 0.0,
+        "liabilities": 0.0,
+        "gap": 0.0,
+        "cumulative_gap": 2.2950530365051236e-12
+      }
+    ]
+  },
+  "delta_eve": {
+    "IDR": {
+      "parallel_up": {
+        "value_native": -12830.944085092051,
+        "value_idr_bn": -12830.944085092051,
+        "pct_of_tier1": -0.046646318777402225
+      },
+      "parallel_down": {
+        "value_native": 17501.182105233893,
+        "value_idr_bn": 17501.182105233893,
+        "pct_of_tier1": 0.06362475855620181
+      },
+      "steepener": {
+        "value_native": 4223.761836210033,
+        "value_idr_bn": 4223.761836210033,
+        "pct_of_tier1": 0.015355295740131461
+      },
+      "flattener": {
+        "value_native": -5141.196597149828,
+        "value_idr_bn": -5141.196597149828,
+        "pct_of_tier1": -0.018690588453782197
+      },
+      "short_up": {
+        "value_native": -11141.849071376026,
+        "value_idr_bn": -11141.849071376026,
+        "pct_of_tier1": -0.040505690002730646
+      },
+      "short_down": {
+        "value_native": 11280.430290637538,
+        "value_idr_bn": 11280.430290637538,
+        "pct_of_tier1": 0.0410094957778446
+      }
+    },
+    "USD": {
+      "parallel_up": {
+        "value_native": 144.90255108359543,
+        "value_idr_bn": 2665.047719529487,
+        "pct_of_tier1": 0.009688660838807593
+      },
+      "parallel_down": {
+        "value_native": -155.09283894374857,
+        "value_idr_bn": -2852.4674938534235,
+        "pct_of_tier1": -0.010370016979113805
+      },
+      "steepener": {
+        "value_native": 14.597114089957358,
+        "value_idr_bn": 268.4701223424957,
+        "pct_of_tier1": 0.000976011026620134
+      },
+      "flattener": {
+        "value_native": 20.068165380652317,
+        "value_idr_bn": 369.09369768095746,
+        "pct_of_tier1": 0.001341823498456353
+      },
+      "short_up": {
+        "value_native": 77.56651434316973,
+        "value_idr_bn": 1426.6033317995777,
+        "pct_of_tier1": 0.005186352098700601
+      },
+      "short_down": {
+        "value_native": -81.23161745437119,
+        "value_idr_bn": -1494.011908220795,
+        "pct_of_tier1": -0.00543141293937002
+      }
+    },
+    "combined_loss": {
+      "parallel_up": {
+        "loss_idr_bn": 12830.944085092051,
+        "pct_of_tier1": 0.046646318777402225
+      },
+      "parallel_down": {
+        "loss_idr_bn": 2852.4674938534235,
+        "pct_of_tier1": 0.010370016979113805
+      },
+      "steepener": {
+        "loss_idr_bn": 0.0,
+        "pct_of_tier1": 0.0
+      },
+      "flattener": {
+        "loss_idr_bn": 5141.196597149828,
+        "pct_of_tier1": 0.018690588453782197
+      },
+      "short_up": {
+        "loss_idr_bn": 11141.849071376026,
+        "pct_of_tier1": 0.040505690002730646
+      },
+      "short_down": {
+        "loss_idr_bn": 1494.011908220795,
+        "pct_of_tier1": 0.00543141293937002
+      }
+    }
+  },
+  "delta_eve_worst": {
+    "scenario": "parallel_up",
+    "loss_idr_bn": 12830.944085092051,
+    "pct_of_tier1": 0.046646318777402225,
+    "outlier_threshold_pct_of_tier1": 0.15,
+    "breaches_outlier_threshold": false,
+    "sign_convention": "delta_eve = EVE(shocked) - EVE(base); negative = loss. combined_loss and delta_eve_worst are loss-positive (SEOJK C.1.e)."
+  },
+  "delta_nii_12m": {
+    "IDR": {
+      "parallel_up": {
+        "value_native": -2103.0773272409456,
+        "value_idr_bn": -2103.0773272409456
+      },
+      "parallel_down": {
+        "value_native": 2103.0773272409497,
+        "value_idr_bn": 2103.0773272409497
+      }
+    },
+    "USD": {
+      "parallel_up": {
+        "value_native": 44.83824793932044,
+        "value_idr_bn": 824.6650560999815
+      },
+      "parallel_down": {
+        "value_native": -44.838247939320425,
+        "value_idr_bn": -824.6650560999813
+      }
+    },
+    "combined_loss": {
+      "parallel_up": {
+        "loss_idr_bn": 2103.0773272409456
+      },
+      "parallel_down": {
+        "loss_idr_bn": 824.6650560999813
+      }
+    }
+  },
+  "delta_nii_worst": {
+    "scenario": "parallel_up",
+    "loss_idr_bn": 2103.0773272409456,
+    "sign_convention": "delta_nii = NII(shocked) - NII(base) over 12 months; negative = loss."
+  },
+  "nmd": {
+    "IDR": {
+      "retail_transactional": {
+        "balance": 602636.231,
+        "core": 197822.88811103124,
+        "non_core": 404813.34288896876,
+        "core_share": 0.32826252046407617,
+        "mean_maturity_years": 1.2440322283232557,
+        "core_avg_maturity_years": 3.7840182352358798,
+        "core_cap": 0.9,
+        "avg_maturity_cap_years": 5.0
+      },
+      "wholesale": {
+        "balance": 394732.45700000005,
+        "core": 71986.5951354431,
+        "non_core": 322745.86186455697,
+        "core_share": 0.18236806692448676,
+        "mean_maturity_years": 0.5543566420261915,
+        "core_avg_maturity_years": 3.027214588188704,
+        "core_cap": 0.5,
+        "avg_maturity_cap_years": 4.0
+      }
+    },
+    "USD": {
+      "retail_transactional": {
+        "balance": 1884.8308503697262,
+        "core": 1677.7743921787035,
+        "non_core": 207.05645819102278,
+        "core_share": 0.8901458673862396,
+        "mean_maturity_years": 3.781260199874887,
+        "core_avg_maturity_years": 4.247565198955185,
+        "core_cap": 0.9,
+        "avg_maturity_cap_years": 5.0
+      },
+      "wholesale": {
+        "balance": 3505.845313179643,
+        "core": 1733.7298429012644,
+        "non_core": 1772.1154702783788,
+        "core_share": 0.4945254818812442,
+        "mean_maturity_years": 1.6818387101189851,
+        "core_avg_maturity_years": 3.398052159164148,
+        "core_cap": 0.5,
+        "avg_maturity_cap_years": 4.0
+      }
+    }
+  },
+  "calibration": {
+    "method": "bounded least squares, per currency, on BCA consolidated 2026-06-30 dEVE (6 scenarios) and dNII (2), loss-positive IDR bn, residuals scaled by 2,000 (IDR) or 200 (USD) IDR bn",
+    "date_mismatch": "targets 2026-06-30; book 2026-09-30",
+    "parameters": {
+      "IDR": {
+        "core_fraction_of_cap": 0.3647361338489735,
+        "core_avg_maturity_fraction_of_cap": 0.756803647047176,
+        "securities_upper_years_beyond_1y": 1.5886341910176638,
+        "bounds_hit": [
+          false,
+          false,
+          false
+        ],
+        "cost": 0.25184467843262803
+      },
+      "USD": {
+        "core_fraction_of_cap": 0.9890509637624884,
+        "core_avg_maturity_fraction_of_cap": 0.849513039791037,
+        "securities_upper_years_beyond_1y": 1.5000000000000002,
+        "bounds_hit": [
+          false,
+          false,
+          true
+        ],
+        "cost": 0.41605748791924635
+      }
+    },
+    "bounds": {
+      "core_fraction": [
+        0.05,
+        1.0
+      ],
+      "avg_mat_fraction": [
+        0.3,
+        1.0
+      ],
+      "securities_upper_years": [
+        1.5,
+        30.0
+      ]
+    },
+    "rows": [
+      {
+        "measure": "EVE",
+        "currency": "IDR",
+        "scenario": "parallel_up",
+        "model_loss_positive_idr_bn": 12830.944085092051,
+        "reported_loss_positive_idr_bn": 13761.956,
+        "difference_idr_bn": -931.0119149079492,
+        "same_sign": true
+      },
+      {
+        "measure": "EVE",
+        "currency": "IDR",
+        "scenario": "parallel_down",
+        "model_loss_positive_idr_bn": -17501.182105233893,
+        "reported_loss_positive_idr_bn": -16596.412,
+        "difference_idr_bn": -904.7701052338925,
+        "same_sign": true
+      },
+      {
+        "measure": "EVE",
+        "currency": "IDR",
+        "scenario": "steepener",
+        "model_loss_positive_idr_bn": -4223.761836210033,
+        "reported_loss_positive_idr_bn": -3736.235,
+        "difference_idr_bn": -487.5268362100328,
+        "same_sign": true
+      },
+      {
+        "measure": "EVE",
+        "currency": "IDR",
+        "scenario": "flattener",
+        "model_loss_positive_idr_bn": 5141.196597149828,
+        "reported_loss_positive_idr_bn": 5266.998,
+        "difference_idr_bn": -125.80140285017114,
+        "same_sign": true
+      },
+      {
+        "measure": "EVE",
+        "currency": "IDR",
+        "scenario": "short_up",
+        "model_loss_positive_idr_bn": 11141.849071376026,
+        "reported_loss_positive_idr_bn": 11334.422,
+        "difference_idr_bn": -192.5729286239748,
+        "same_sign": true
+      },
+      {
+        "measure": "EVE",
+        "currency": "IDR",
+        "scenario": "short_down",
+        "model_loss_positive_idr_bn": -11280.430290637538,
+        "reported_loss_positive_idr_bn": -11128.93,
+        "difference_idr_bn": -151.50029063753755,
+        "same_sign": true
+      },
+      {
+        "measure": "NII",
+        "currency": "IDR",
+        "scenario": "parallel_up",
+        "model_loss_positive_idr_bn": 2103.0773272409456,
+        "reported_loss_positive_idr_bn": 2216.85,
+        "difference_idr_bn": -113.77267275905433,
+        "same_sign": true
+      },
+      {
+        "measure": "NII",
+        "currency": "IDR",
+        "scenario": "parallel_down",
+        "model_loss_positive_idr_bn": -2103.0773272409497,
+        "reported_loss_positive_idr_bn": -2049.449,
+        "difference_idr_bn": -53.6283272409496,
+        "same_sign": true
+      },
+      {
+        "measure": "EVE",
+        "currency": "USD",
+        "scenario": "parallel_up",
+        "model_loss_positive_idr_bn": -2665.047719529487,
+        "reported_loss_positive_idr_bn": -2667.067,
+        "difference_idr_bn": 2.0192804705129674,
+        "same_sign": true
+      },
+      {
+        "measure": "EVE",
+        "currency": "USD",
+        "scenario": "parallel_down",
+        "model_loss_positive_idr_bn": 2852.4674938534235,
+        "reported_loss_positive_idr_bn": 2893.27,
+        "difference_idr_bn": -40.802506146576434,
+        "same_sign": true
+      },
+      {
+        "measure": "EVE",
+        "currency": "USD",
+        "scenario": "steepener",
+        "model_loss_positive_idr_bn": -268.4701223424957,
+        "reported_loss_positive_idr_bn": -234.995,
+        "difference_idr_bn": -33.475122342495695,
+        "same_sign": true
+      },
+      {
+        "measure": "EVE",
+        "currency": "USD",
+        "scenario": "flattener",
+        "model_loss_positive_idr_bn": -369.09369768095746,
+        "reported_loss_positive_idr_bn": -387.923,
+        "difference_idr_bn": 18.82930231904254,
+        "same_sign": true
+      },
+      {
+        "measure": "EVE",
+        "currency": "USD",
+        "scenario": "short_up",
+        "model_loss_positive_idr_bn": -1426.6033317995777,
+        "reported_loss_positive_idr_bn": -1458.569,
+        "difference_idr_bn": 31.965668200422215,
+        "same_sign": true
+      },
+      {
+        "measure": "EVE",
+        "currency": "USD",
+        "scenario": "short_down",
+        "model_loss_positive_idr_bn": 1494.011908220795,
+        "reported_loss_positive_idr_bn": 1522.884,
+        "difference_idr_bn": -28.872091779204993,
+        "same_sign": true
+      },
+      {
+        "measure": "NII",
+        "currency": "USD",
+        "scenario": "parallel_up",
+        "model_loss_positive_idr_bn": -824.6650560999815,
+        "reported_loss_positive_idr_bn": -705.731,
+        "difference_idr_bn": -118.93405609998149,
+        "same_sign": true
+      },
+      {
+        "measure": "NII",
+        "currency": "USD",
+        "scenario": "parallel_down",
+        "model_loss_positive_idr_bn": 824.6650560999813,
+        "reported_loss_positive_idr_bn": 705.754,
+        "difference_idr_bn": 118.91105609998124,
+        "same_sign": true
+      }
+    ],
+    "repricing_band_check": {
+      "note": "Disclosed table includes items outside the modelled scope (trading assets, funds); shares are compared, not amounts. Currencies combined at JISDOR.",
+      "rows": [
+        {
+          "band": "floating_le_3m",
+          "disclosed_idr_bn": 827418.07,
+          "disclosed_share": 0.5483713729221998,
+          "model_idr_bn": 855100.3593059637,
+          "model_share": 0.5713213794095935,
+          "share_difference_pp": 2.295000648739365
+        },
+        {
+          "band": "floating_3m_1y",
+          "disclosed_idr_bn": 28044.154,
+          "disclosed_share": 0.01858626465750452,
+          "model_idr_bn": 29441.28869403705,
+          "model_share": 0.01967071757743794,
+          "share_difference_pp": 0.10844529199334173
+        },
+        {
+          "band": "fixed_le_3m",
+          "disclosed_idr_bn": 105462.628,
+          "disclosed_share": 0.06989536270140104,
+          "model_idr_bn": 115992.8496518977,
+          "model_share": 0.07749873350370091,
+          "share_difference_pp": 0.7603370802299878
+        },
+        {
+          "band": "fixed_3m_1y",
+          "disclosed_idr_bn": 105077.396,
+          "disclosed_share": 0.0696400501715048,
+          "model_idr_bn": 100561.10395425191,
+          "model_share": 0.06718826392813801,
+          "share_difference_pp": -0.24517862433667964
+        },
+        {
+          "band": "fixed_gt_1y",
+          "disclosed_idr_bn": 442862.202,
+          "disclosed_share": 0.29350694954738976,
+          "model_idr_bn": 395610.78839386825,
+          "model_share": 0.2643209055811296,
+          "share_difference_pp": -2.9186043966260176
+        }
+      ]
+    }
+  },
+  "reported_vs_model": {
+    "bank_disclosure_as_of": "2026-06-30",
+    "model_book_as_of": "2026-09-30",
+    "sign_convention": "loss-positive for both model and reported (BCA footnote: positive values in every scenario denote potential loss; EVE ratio and NII ratio both use it).",
+    "model": "calibrated (fitted behavioural parameters)",
+    "rows": [
+      {
+        "measure": "EVE",
+        "currency": "IDR",
+        "scenario": "parallel_up",
+        "model_loss_positive_idr_bn": 12830.944085092051,
+        "reported_loss_positive_idr_bn": 13761.956,
+        "difference_idr_bn": -931.0119149079492,
+        "same_sign": true
+      },
+      {
+        "measure": "EVE",
+        "currency": "IDR",
+        "scenario": "parallel_down",
+        "model_loss_positive_idr_bn": -17501.182105233893,
+        "reported_loss_positive_idr_bn": -16596.412,
+        "difference_idr_bn": -904.7701052338925,
+        "same_sign": true
+      },
+      {
+        "measure": "EVE",
+        "currency": "IDR",
+        "scenario": "steepener",
+        "model_loss_positive_idr_bn": -4223.761836210033,
+        "reported_loss_positive_idr_bn": -3736.235,
+        "difference_idr_bn": -487.5268362100328,
+        "same_sign": true
+      },
+      {
+        "measure": "EVE",
+        "currency": "IDR",
+        "scenario": "flattener",
+        "model_loss_positive_idr_bn": 5141.196597149828,
+        "reported_loss_positive_idr_bn": 5266.998,
+        "difference_idr_bn": -125.80140285017114,
+        "same_sign": true
+      },
+      {
+        "measure": "EVE",
+        "currency": "IDR",
+        "scenario": "short_up",
+        "model_loss_positive_idr_bn": 11141.849071376026,
+        "reported_loss_positive_idr_bn": 11334.422,
+        "difference_idr_bn": -192.5729286239748,
+        "same_sign": true
+      },
+      {
+        "measure": "EVE",
+        "currency": "IDR",
+        "scenario": "short_down",
+        "model_loss_positive_idr_bn": -11280.430290637538,
+        "reported_loss_positive_idr_bn": -11128.93,
+        "difference_idr_bn": -151.50029063753755,
+        "same_sign": true
+      },
+      {
+        "measure": "NII",
+        "currency": "IDR",
+        "scenario": "parallel_up",
+        "model_loss_positive_idr_bn": 2103.0773272409456,
+        "reported_loss_positive_idr_bn": 2216.85,
+        "difference_idr_bn": -113.77267275905433,
+        "same_sign": true
+      },
+      {
+        "measure": "NII",
+        "currency": "IDR",
+        "scenario": "parallel_down",
+        "model_loss_positive_idr_bn": -2103.0773272409497,
+        "reported_loss_positive_idr_bn": -2049.449,
+        "difference_idr_bn": -53.6283272409496,
+        "same_sign": true
+      },
+      {
+        "measure": "EVE",
+        "currency": "USD",
+        "scenario": "parallel_up",
+        "model_loss_positive_idr_bn": -2665.047719529487,
+        "reported_loss_positive_idr_bn": -2667.067,
+        "difference_idr_bn": 2.0192804705129674,
+        "same_sign": true
+      },
+      {
+        "measure": "EVE",
+        "currency": "USD",
+        "scenario": "parallel_down",
+        "model_loss_positive_idr_bn": 2852.4674938534235,
+        "reported_loss_positive_idr_bn": 2893.27,
+        "difference_idr_bn": -40.802506146576434,
+        "same_sign": true
+      },
+      {
+        "measure": "EVE",
+        "currency": "USD",
+        "scenario": "steepener",
+        "model_loss_positive_idr_bn": -268.4701223424957,
+        "reported_loss_positive_idr_bn": -234.995,
+        "difference_idr_bn": -33.475122342495695,
+        "same_sign": true
+      },
+      {
+        "measure": "EVE",
+        "currency": "USD",
+        "scenario": "flattener",
+        "model_loss_positive_idr_bn": -369.09369768095746,
+        "reported_loss_positive_idr_bn": -387.923,
+        "difference_idr_bn": 18.82930231904254,
+        "same_sign": true
+      },
+      {
+        "measure": "EVE",
+        "currency": "USD",
+        "scenario": "short_up",
+        "model_loss_positive_idr_bn": -1426.6033317995777,
+        "reported_loss_positive_idr_bn": -1458.569,
+        "difference_idr_bn": 31.965668200422215,
+        "same_sign": true
+      },
+      {
+        "measure": "EVE",
+        "currency": "USD",
+        "scenario": "short_down",
+        "model_loss_positive_idr_bn": 1494.011908220795,
+        "reported_loss_positive_idr_bn": 1522.884,
+        "difference_idr_bn": -28.872091779204993,
+        "same_sign": true
+      },
+      {
+        "measure": "NII",
+        "currency": "USD",
+        "scenario": "parallel_up",
+        "model_loss_positive_idr_bn": -824.6650560999815,
+        "reported_loss_positive_idr_bn": -705.731,
+        "difference_idr_bn": -118.93405609998149,
+        "same_sign": true
+      },
+      {
+        "measure": "NII",
+        "currency": "USD",
+        "scenario": "parallel_down",
+        "model_loss_positive_idr_bn": 824.6650560999813,
+        "reported_loss_positive_idr_bn": 705.754,
+        "difference_idr_bn": 118.91105609998124,
+        "same_sign": true
+      }
+    ],
+    "max_abs_residual_idr_bn": {
+      "IDR": 931.0119149079492,
+      "USD": 118.93405609998149
+    },
+    "all_signs_agree": true,
+    "model_worst_eve_loss_idr_bn": 12830.944085092051,
+    "model_worst_eve_scenario": "parallel_up",
+    "reported_worst_eve_loss_idr_bn": 13761.956,
+    "reported_worst_eve_pct_tier1_jun2026": 5.24,
+    "reported_worst_nii_loss_idr_bn": 2216.85,
+    "model_worst_nii_loss_idr_bn": 2103.0773272409456,
+    "uncalibrated_regulatory_max_nmd": {
+      "definition": "core share and average maturity at the SEOJK caps; securities beyond 1y uniform on 1-10 years (uncalibrated)",
+      "worst_scenario": "parallel_down",
+      "worst_loss_idr_bn": 23836.76744474108,
+      "worst_loss_pct_tier1": 0.0866574934374534,
+      "rows": [
+        {
+          "measure": "EVE",
+          "currency": "IDR",
+          "scenario": "parallel_up",
+          "model_loss_positive_idr_bn": -18830.192397127626,
+          "reported_loss_positive_idr_bn": 13761.956,
+          "difference_idr_bn": -32592.148397127625,
+          "same_sign": false
+        },
+        {
+          "measure": "EVE",
+          "currency": "IDR",
+          "scenario": "parallel_down",
+          "model_loss_positive_idr_bn": 21035.237116188277,
+          "reported_loss_positive_idr_bn": -16596.412,
+          "difference_idr_bn": 37631.64911618827,
+          "same_sign": false
+        },
+        {
+          "measure": "EVE",
+          "currency": "IDR",
+          "scenario": "steepener",
+          "model_loss_positive_idr_bn": -10285.911918182625,
+          "reported_loss_positive_idr_bn": -3736.235,
+          "difference_idr_bn": -6549.676918182624,
+          "same_sign": true
+        },
+        {
+          "measure": "EVE",
+          "currency": "IDR",
+          "scenario": "flattener",
+          "model_loss_positive_idr_bn": 4114.983372813207,
+          "reported_loss_positive_idr_bn": 5266.998,
+          "difference_idr_bn": -1152.0146271867925,
+          "same_sign": true
+        },
+        {
+          "measure": "EVE",
+          "currency": "IDR",
+          "scenario": "short_up",
+          "model_loss_positive_idr_bn": -4516.369882976287,
+          "reported_loss_positive_idr_bn": 11334.422,
+          "difference_idr_bn": -15850.791882976288,
+          "same_sign": false
+        },
+        {
+          "measure": "EVE",
+          "currency": "IDR",
+          "scenario": "short_down",
+          "model_loss_positive_idr_bn": 5215.311596106272,
+          "reported_loss_positive_idr_bn": -11128.93,
+          "difference_idr_bn": 16344.241596106272,
+          "same_sign": false
+        },
+        {
+          "measure": "NII",
+          "currency": "IDR",
+          "scenario": "parallel_up",
+          "model_loss_positive_idr_bn": -16641.46471134689,
+          "reported_loss_positive_idr_bn": 2216.85,
+          "difference_idr_bn": -18858.314711346888,
+          "same_sign": false
+        },
+        {
+          "measure": "NII",
+          "currency": "IDR",
+          "scenario": "parallel_down",
+          "model_loss_positive_idr_bn": 16641.464711346885,
+          "reported_loss_positive_idr_bn": -2049.449,
+          "difference_idr_bn": 18690.913711346886,
+          "same_sign": false
+        },
+        {
+          "measure": "EVE",
+          "currency": "USD",
+          "scenario": "parallel_up",
+          "model_loss_positive_idr_bn": -2587.2456252238485,
+          "reported_loss_positive_idr_bn": -2667.067,
+          "difference_idr_bn": 79.82137477615152,
+          "same_sign": true
+        },
+        {
+          "measure": "EVE",
+          "currency": "USD",
+          "scenario": "parallel_down",
+          "model_loss_positive_idr_bn": 2801.530328552804,
+          "reported_loss_positive_idr_bn": 2893.27,
+          "difference_idr_bn": -91.73967144719609,
+          "same_sign": true
+        },
+        {
+          "measure": "EVE",
+          "currency": "USD",
+          "scenario": "steepener",
+          "model_loss_positive_idr_bn": -395.3299199596118,
+          "reported_loss_positive_idr_bn": -234.995,
+          "difference_idr_bn": -160.3349199596118,
+          "same_sign": true
+        },
+        {
+          "measure": "EVE",
+          "currency": "USD",
+          "scenario": "flattener",
+          "model_loss_positive_idr_bn": -219.66682544463308,
+          "reported_loss_positive_idr_bn": -387.923,
+          "difference_idr_bn": 168.25617455536693,
+          "same_sign": true
+        },
+        {
+          "measure": "EVE",
+          "currency": "USD",
+          "scenario": "short_up",
+          "model_loss_positive_idr_bn": -1269.973686321126,
+          "reported_loss_positive_idr_bn": -1458.569,
+          "difference_idr_bn": 188.59531367887394,
+          "same_sign": true
+        },
+        {
+          "measure": "EVE",
+          "currency": "USD",
+          "scenario": "short_down",
+          "model_loss_positive_idr_bn": 1327.17717447703,
+          "reported_loss_positive_idr_bn": 1522.884,
+          "difference_idr_bn": -195.70682552297012,
+          "same_sign": true
+        },
+        {
+          "measure": "NII",
+          "currency": "USD",
+          "scenario": "parallel_up",
+          "model_loss_positive_idr_bn": -838.5180729084952,
+          "reported_loss_positive_idr_bn": -705.731,
+          "difference_idr_bn": -132.78707290849525,
+          "same_sign": true
+        },
+        {
+          "measure": "NII",
+          "currency": "USD",
+          "scenario": "parallel_down",
+          "model_loss_positive_idr_bn": 838.5180729084952,
+          "reported_loss_positive_idr_bn": 705.754,
+          "difference_idr_bn": 132.76407290849522,
+          "same_sign": true
+        }
+      ]
+    },
+    "explanation": [
+      "Three behavioural parameters per currency are fitted to the same disclosure the model is compared with, so agreement is in-sample, not a validation.",
+      "Uncalibrated, with core NMD at the SEOJK caps, the IDR book shows the opposite sign in four of six EVE scenarios and a 7x larger dNII: core deposits slotted at up to the cap lengthen liabilities and do not reprice within 12 months.",
+      "The fit prefers a core share well below the cap and securities that mature soon after one year; both act as effective parameters that also absorb hedges, deposit pass-through and trading positions that are not modelled.",
+      "Disclosure date (2026-06-30) and balance-sheet date (2026-09-30) differ."
+    ]
+  },
+  "sensitivities": {
+    "bond_upper_years": [
+      {
+        "upper_years": 1.5,
+        "idr_parallel_up_idr_bn": -12348.548061545007,
+        "worst_scenario": "parallel_up",
+        "worst_loss_idr_bn": 12348.548061545007
+      },
+      {
+        "upper_years": 3.0,
+        "idr_parallel_up_idr_bn": -17816.368598678615,
+        "worst_scenario": "parallel_up",
+        "worst_loss_idr_bn": 17816.368598678615
+      },
+      {
+        "upper_years": 5.0,
+        "idr_parallel_up_idr_bn": -24505.094206190202,
+        "worst_scenario": "parallel_up",
+        "worst_loss_idr_bn": 24505.094206190202
+      },
+      {
+        "upper_years": 10.0,
+        "idr_parallel_up_idr_bn": -37508.83367190231,
+        "worst_scenario": "parallel_up",
+        "worst_loss_idr_bn": 37508.83367190231
+      },
+      {
+        "upper_years": 20.0,
+        "idr_parallel_up_idr_bn": -53921.284625781234,
+        "worst_scenario": "parallel_up",
+        "worst_loss_idr_bn": 53921.284625781234
+      }
+    ],
+    "core_fraction": [
+      {
+        "idr_core_fraction_of_cap": 0.25,
+        "idr_parallel_up_idr_bn": -21064.299103981582,
+        "worst_scenario": "parallel_up",
+        "worst_loss_idr_bn": 21064.299103981582
+      },
+      {
+        "idr_core_fraction_of_cap": 0.5,
+        "idr_parallel_up_idr_bn": -3124.538666944485,
+        "worst_scenario": "short_up",
+        "worst_loss_idr_bn": 6236.077408900019
+      },
+      {
+        "idr_core_fraction_of_cap": 0.75,
+        "idr_parallel_up_idr_bn": 14815.221770092612,
+        "worst_scenario": "parallel_down",
+        "worst_loss_idr_bn": 17895.242387513288
+      },
+      {
+        "idr_core_fraction_of_cap": 1.0,
+        "idr_parallel_up_idr_bn": 32754.98220713006,
+        "worst_scenario": "parallel_down",
+        "worst_loss_idr_bn": 39013.208448036465
+      }
+    ],
+    "regulatory_max_nmd": {
+      "definition": "core share and average maturity at the SEOJK caps; securities beyond 1y uniform on 1-10 years (uncalibrated)",
+      "worst_scenario": "parallel_down",
+      "worst_loss_idr_bn": 23836.76744474108,
+      "worst_loss_pct_tier1": 0.0866574934374534,
+      "rows": [
+        {
+          "measure": "EVE",
+          "currency": "IDR",
+          "scenario": "parallel_up",
+          "model_loss_positive_idr_bn": -18830.192397127626,
+          "reported_loss_positive_idr_bn": 13761.956,
+          "difference_idr_bn": -32592.148397127625,
+          "same_sign": false
+        },
+        {
+          "measure": "EVE",
+          "currency": "IDR",
+          "scenario": "parallel_down",
+          "model_loss_positive_idr_bn": 21035.237116188277,
+          "reported_loss_positive_idr_bn": -16596.412,
+          "difference_idr_bn": 37631.64911618827,
+          "same_sign": false
+        },
+        {
+          "measure": "EVE",
+          "currency": "IDR",
+          "scenario": "steepener",
+          "model_loss_positive_idr_bn": -10285.911918182625,
+          "reported_loss_positive_idr_bn": -3736.235,
+          "difference_idr_bn": -6549.676918182624,
+          "same_sign": true
+        },
+        {
+          "measure": "EVE",
+          "currency": "IDR",
+          "scenario": "flattener",
+          "model_loss_positive_idr_bn": 4114.983372813207,
+          "reported_loss_positive_idr_bn": 5266.998,
+          "difference_idr_bn": -1152.0146271867925,
+          "same_sign": true
+        },
+        {
+          "measure": "EVE",
+          "currency": "IDR",
+          "scenario": "short_up",
+          "model_loss_positive_idr_bn": -4516.369882976287,
+          "reported_loss_positive_idr_bn": 11334.422,
+          "difference_idr_bn": -15850.791882976288,
+          "same_sign": false
+        },
+        {
+          "measure": "EVE",
+          "currency": "IDR",
+          "scenario": "short_down",
+          "model_loss_positive_idr_bn": 5215.311596106272,
+          "reported_loss_positive_idr_bn": -11128.93,
+          "difference_idr_bn": 16344.241596106272,
+          "same_sign": false
+        },
+        {
+          "measure": "NII",
+          "currency": "IDR",
+          "scenario": "parallel_up",
+          "model_loss_positive_idr_bn": -16641.46471134689,
+          "reported_loss_positive_idr_bn": 2216.85,
+          "difference_idr_bn": -18858.314711346888,
+          "same_sign": false
+        },
+        {
+          "measure": "NII",
+          "currency": "IDR",
+          "scenario": "parallel_down",
+          "model_loss_positive_idr_bn": 16641.464711346885,
+          "reported_loss_positive_idr_bn": -2049.449,
+          "difference_idr_bn": 18690.913711346886,
+          "same_sign": false
+        },
+        {
+          "measure": "EVE",
+          "currency": "USD",
+          "scenario": "parallel_up",
+          "model_loss_positive_idr_bn": -2587.2456252238485,
+          "reported_loss_positive_idr_bn": -2667.067,
+          "difference_idr_bn": 79.82137477615152,
+          "same_sign": true
+        },
+        {
+          "measure": "EVE",
+          "currency": "USD",
+          "scenario": "parallel_down",
+          "model_loss_positive_idr_bn": 2801.530328552804,
+          "reported_loss_positive_idr_bn": 2893.27,
+          "difference_idr_bn": -91.73967144719609,
+          "same_sign": true
+        },
+        {
+          "measure": "EVE",
+          "currency": "USD",
+          "scenario": "steepener",
+          "model_loss_positive_idr_bn": -395.3299199596118,
+          "reported_loss_positive_idr_bn": -234.995,
+          "difference_idr_bn": -160.3349199596118,
+          "same_sign": true
+        },
+        {
+          "measure": "EVE",
+          "currency": "USD",
+          "scenario": "flattener",
+          "model_loss_positive_idr_bn": -219.66682544463308,
+          "reported_loss_positive_idr_bn": -387.923,
+          "difference_idr_bn": 168.25617455536693,
+          "same_sign": true
+        },
+        {
+          "measure": "EVE",
+          "currency": "USD",
+          "scenario": "short_up",
+          "model_loss_positive_idr_bn": -1269.973686321126,
+          "reported_loss_positive_idr_bn": -1458.569,
+          "difference_idr_bn": 188.59531367887394,
+          "same_sign": true
+        },
+        {
+          "measure": "EVE",
+          "currency": "USD",
+          "scenario": "short_down",
+          "model_loss_positive_idr_bn": 1327.17717447703,
+          "reported_loss_positive_idr_bn": 1522.884,
+          "difference_idr_bn": -195.70682552297012,
+          "same_sign": true
+        },
+        {
+          "measure": "NII",
+          "currency": "USD",
+          "scenario": "parallel_up",
+          "model_loss_positive_idr_bn": -838.5180729084952,
+          "reported_loss_positive_idr_bn": -705.731,
+          "difference_idr_bn": -132.78707290849525,
+          "same_sign": true
+        },
+        {
+          "measure": "NII",
+          "currency": "USD",
+          "scenario": "parallel_down",
+          "model_loss_positive_idr_bn": 838.5180729084952,
+          "reported_loss_positive_idr_bn": 705.754,
+          "difference_idr_bn": 132.76407290849522,
+          "same_sign": true
+        }
+      ]
+    }
+  },
+  "case_40bps": {
+    "bank": "Bank Nusantara Sejahtera (fictional)",
+    "parameters": {
+      "name": "Bank Nusantara Sejahtera (fictional)",
+      "scale_vs_disclosure": 0.3,
+      "fixed_loan_share": 0.63,
+      "casa_to_td_shift": 0.0,
+      "hike_dec": 0.02,
+      "irs_target_nii_reduction": 0.5,
+      "irs_tenor_grid_years": [
+        2.0,
+        3.0,
+        5.0,
+        7.0,
+        10.0,
+        15.0,
+        20.0
+      ],
+      "conversion_fraction": 0.35,
+      "conversion_concession_dec": 0.0015
+    },
+    "tier1_idr_bn": 82520.6217,
+    "hike_bp": 200.0,
+    "before": {
+      "nii_hike_idr_bn": -1653.7873195892462,
+      "nim_change_bps": -40.00603687909938,
+      "nii_parallel_up_idr_bn": -3307.5746391784896,
+      "nii_parallel_down_idr_bn": 3307.574639178491,
+      "delta_eve_idr_bn": {
+        "parallel_up": -14155.624115973595,
+        "parallel_down": 19734.859529485635,
+        "steepener": -3001.6660331840976,
+        "flattener": 942.6457850751467,
+        "short_up": -6721.966481587384,
+        "short_down": 6979.980074242922
+      },
+      "worst_scenario": "parallel_up",
+      "worst_loss_idr_bn": 14155.624115973595,
+      "worst_loss_pct_tier1": 0.17154044436838742,
+      "earning_assets_idr_bn": 413384.44109999936
+    },
+    "irs_tenor_grid": [
+      {
+        "tenor_years": 2.0,
+        "notional_idr_bn": 49615.60421184585,
+        "worst_loss_idr_bn": 11253.259551106195,
+        "nim_change_bps": -20.00301843954969,
+        "carry_cost_idr_bn_per_year": 297.7371255668429
+      },
+      {
+        "tenor_years": 3.0,
+        "notional_idr_bn": 49615.60421184585,
+        "worst_loss_idr_bn": 9978.331630290428,
+        "nim_change_bps": -20.00301843954969,
+        "carry_cost_idr_bn_per_year": 416.81457567526945
+      },
+      {
+        "tenor_years": 5.0,
+        "notional_idr_bn": 49615.60421184585,
+        "worst_loss_idr_bn": 7223.598087115097,
+        "nim_change_bps": -20.00301843954969,
+        "carry_cost_idr_bn_per_year": 577.5691333216545
+      },
+      {
+        "tenor_years": 7.0,
+        "notional_idr_bn": 49615.60421184585,
+        "worst_loss_idr_bn": 5091.496731046413,
+        "nim_change_bps": -20.00301843954969,
+        "carry_cost_idr_bn_per_year": 630.6578298283282
+      },
+      {
+        "tenor_years": 10.0,
+        "notional_idr_bn": 49615.60421184585,
+        "worst_loss_idr_bn": 4598.701064078021,
+        "nim_change_bps": -20.00301843954969,
+        "carry_cost_idr_bn_per_year": 645.0463550497649
+      },
+      {
+        "tenor_years": 15.0,
+        "notional_idr_bn": 49615.60421184585,
+        "worst_loss_idr_bn": 6843.541334344598,
+        "nim_change_bps": -20.00301843954969,
+        "carry_cost_idr_bn_per_year": 646.0386671340013
+      },
+      {
+        "tenor_years": 20.0,
+        "notional_idr_bn": 49615.60421184585,
+        "worst_loss_idr_bn": 9644.823421465,
+        "nim_change_bps": -20.00301843954969,
+        "carry_cost_idr_bn_per_year": 646.0386671340027
+      }
+    ],
+    "irs_choice": {
+      "tenor_years": 10.0,
+      "notional_idr_bn": 49615.60421184585,
+      "worst_loss_idr_bn": 4598.701064078021,
+      "nim_change_bps": -20.00301843954969,
+      "carry_cost_idr_bn_per_year": 645.0463550497649
+    },
+    "after_irs": {
+      "nii_hike_idr_bn": -826.8936597946231,
+      "nim_change_bps": -20.00301843954969,
+      "nii_parallel_up_idr_bn": -1653.7873195892435,
+      "nii_parallel_down_idr_bn": 1653.7873195892453,
+      "delta_eve_idr_bn": {
+        "parallel_up": -2718.139249098138,
+        "parallel_down": 3617.9395627619233,
+        "steepener": 4027.688021629583,
+        "flattener": -3790.6253127532545,
+        "short_up": -4598.701064078021,
+        "short_down": 4719.00553801225
+      },
+      "worst_scenario": "short_up",
+      "worst_loss_idr_bn": 4598.701064078021,
+      "worst_loss_pct_tier1": 0.05572790133351626,
+      "earning_assets_idr_bn": 413384.44109999936
+    },
+    "after_conversion": {
+      "nii_hike_idr_bn": -954.7379432531849,
+      "nim_change_bps": -23.095642901137392,
+      "nii_parallel_up_idr_bn": -1909.475886506368,
+      "nii_parallel_down_idr_bn": 1909.4758865063689,
+      "delta_eve_idr_bn": {
+        "parallel_up": -8484.881249741418,
+        "parallel_down": 11708.658346469922,
+        "steepener": -499.7924418147886,
+        "flattener": -577.342040921154,
+        "short_up": -4973.6571178917075,
+        "short_down": 5114.888495880936
+      },
+      "worst_scenario": "parallel_up",
+      "worst_loss_idr_bn": 8484.881249741418,
+      "worst_loss_pct_tier1": 0.10282134422820785,
+      "earning_assets_idr_bn": 413384.44109999936
+    },
+    "after_both": {
+      "nii_hike_idr_bn": -127.84428345856176,
+      "nim_change_bps": -3.0926244615876994,
+      "nii_parallel_up_idr_bn": -255.6885669171217,
+      "nii_parallel_down_idr_bn": 255.68856691712267,
+      "delta_eve_idr_bn": {
+        "parallel_up": 2952.6036171340966,
+        "parallel_down": -4408.261620253732,
+        "steepener": 6529.56161299895,
+        "flattener": -5310.613138749497,
+        "short_up": -2850.3917003823444,
+        "short_down": 2853.913959650439
+      },
+      "worst_scenario": "flattener",
+      "worst_loss_idr_bn": 5310.613138749497,
+      "worst_loss_pct_tier1": 0.06435498217713376,
+      "earning_assets_idr_bn": 413384.44109999936
+    },
+    "conversion": {
+      "converted_notional_idr_bn": 65101.00996980003,
+      "concession_cost_idr_bn_per_year": 97.65151495470005
+    },
+    "hedge_cost_total_idr_bn_per_year": 742.6978700044649,
+    "nmd_behaviour_used": {
+      "core_fraction": 0.3647361338489735,
+      "avg_mat_fraction": 0.756803647047176
+    },
+    "scenarios": [
+      "parallel_up",
+      "parallel_down",
+      "steepener",
+      "flattener",
+      "short_up",
+      "short_down"
+    ],
+    "book_total_notional_idr": 765195.0995999984
+  }
+}

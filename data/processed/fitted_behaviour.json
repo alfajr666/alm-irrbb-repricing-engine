@@ -1,0 +1,144 @@
+{
+  "targets": "BCA consolidated IRRBB 2026-06-30 (loss-positive), data/raw/bca_irrbb_2026-06-30.csv",
+  "book_date": "2026-09-30",
+  "IDR": {
+    "core_fraction": 0.3647361338489735,
+    "avg_mat_fraction": 0.756803647047176,
+    "bond_upper_years": 1.5886341910176638,
+    "cost": 0.25184467843262803,
+    "scale_idr_bn": 2000.0,
+    "bounds_hit": [
+      false,
+      false,
+      false
+    ],
+    "rows": [
+      {
+        "measure": "EVE",
+        "scenario": "parallel_up",
+        "reported_loss_positive_idr_bn": 13761.956,
+        "fitted_loss_positive_idr_bn": 12830.944085092051,
+        "residual_idr_bn": -931.0119149079492
+      },
+      {
+        "measure": "EVE",
+        "scenario": "parallel_down",
+        "reported_loss_positive_idr_bn": -16596.412,
+        "fitted_loss_positive_idr_bn": -17501.182105233893,
+        "residual_idr_bn": -904.7701052338925
+      },
+      {
+        "measure": "EVE",
+        "scenario": "steepener",
+        "reported_loss_positive_idr_bn": -3736.235,
+        "fitted_loss_positive_idr_bn": -4223.761836210033,
+        "residual_idr_bn": -487.5268362100328
+      },
+      {
+        "measure": "EVE",
+        "scenario": "flattener",
+        "reported_loss_positive_idr_bn": 5266.998,
+        "fitted_loss_positive_idr_bn": 5141.196597149828,
+        "residual_idr_bn": -125.80140285017114
+      },
+      {
+        "measure": "EVE",
+        "scenario": "short_up",
+        "reported_loss_positive_idr_bn": 11334.422,
+        "fitted_loss_positive_idr_bn": 11141.849071376026,
+        "residual_idr_bn": -192.5729286239748
+      },
+      {
+        "measure": "EVE",
+        "scenario": "short_down",
+        "reported_loss_positive_idr_bn": -11128.93,
+        "fitted_loss_positive_idr_bn": -11280.430290637538,
+        "residual_idr_bn": -151.50029063753755
+      },
+      {
+        "measure": "NII",
+        "scenario": "parallel_up",
+        "reported_loss_positive_idr_bn": 2216.85,
+        "fitted_loss_positive_idr_bn": 2103.0773272409456,
+        "residual_idr_bn": -113.77267275905433
+      },
+      {
+        "measure": "NII",
+        "scenario": "parallel_down",
+        "reported_loss_positive_idr_bn": -2049.449,
+        "fitted_loss_positive_idr_bn": -2103.0773272409497,
+        "residual_idr_bn": -53.6283272409496
+      }
+    ]
+  },
+  "USD": {
+    "core_fraction": 0.9890509637624884,
+    "avg_mat_fraction": 0.849513039791037,
+    "bond_upper_years": 1.5000000000000002,
+    "cost": 0.41605748791924635,
+    "scale_idr_bn": 200.0,
+    "bounds_hit": [
+      false,
+      false,
+      true
+    ],
+    "rows": [
+      {
+        "measure": "EVE",
+        "scenario": "parallel_up",
+        "reported_loss_positive_idr_bn": -2667.067,
+        "fitted_loss_positive_idr_bn": -2665.047719529487,
+        "residual_idr_bn": 2.0192804705129674
+      },
+      {
+        "measure": "EVE",
+        "scenario": "parallel_down",
+        "reported_loss_positive_idr_bn": 2893.27,
+        "fitted_loss_positive_idr_bn": 2852.4674938534235,
+        "residual_idr_bn": -40.802506146576434
+      },
+      {
+        "measure": "EVE",
+        "scenario": "steepener",
+        "reported_loss_positive_idr_bn": -234.995,
+        "fitted_loss_positive_idr_bn": -268.4701223424957,
+        "residual_idr_bn": -33.475122342495695
+      },
+      {
+        "measure": "EVE",
+        "scenario": "flattener",
+        "reported_loss_positive_idr_bn": -387.923,
+        "fitted_loss_positive_idr_bn": -369.09369768095746,
+        "residual_idr_bn": 18.82930231904254
+      },
+      {
+        "measure": "EVE",
+        "scenario": "short_up",
+        "reported_loss_positive_idr_bn": -1458.569,
+        "fitted_loss_positive_idr_bn": -1426.6033317995777,
+        "residual_idr_bn": 31.965668200422215
+      },
+      {
+        "measure": "EVE",
+        "scenario": "short_down",
+        "reported_loss_positive_idr_bn": 1522.884,
+        "fitted_loss_positive_idr_bn": 1494.011908220795,
+        "residual_idr_bn": -28.872091779204993
+      },
+      {
+        "measure": "NII",
+        "scenario": "parallel_up",
+        "reported_loss_positive_idr_bn": -705.731,
+        "fitted_loss_positive_idr_bn": -824.6650560999815,
+        "residual_idr_bn": -118.93405609998149
+      },
+      {
+        "measure": "NII",
+        "scenario": "parallel_down",
+        "reported_loss_positive_idr_bn": 705.754,
+        "fitted_loss_positive_idr_bn": 824.6650560999813,
+        "residual_idr_bn": 118.91105609998124
+      }
+    ]
+  }
+}

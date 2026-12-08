@@ -1,0 +1,36 @@
+{
+  "properties": {
+    "ccy": {
+      "title": "Ccy",
+      "type": "string"
+    },
+    "tenor_years": {
+      "exclusiveMinimum": 0,
+      "title": "Tenor Years",
+      "type": "number"
+    },
+    "par_yield_dec": {
+      "exclusiveMaximum": 0.5,
+      "exclusiveMinimum": -0.01,
+      "title": "Par Yield Dec",
+      "type": "number"
+    },
+    "as_of": {
+      "title": "As Of",
+      "type": "string"
+    },
+    "source_ref": {
+      "title": "Source Ref",
+      "type": "string"
+    }
+  },
+  "required": [
+    "ccy",
+    "tenor_years",
+    "par_yield_dec",
+    "as_of",
+    "source_ref"
+  ],
+  "title": "CurveNode",
+  "type": "object"
+}
