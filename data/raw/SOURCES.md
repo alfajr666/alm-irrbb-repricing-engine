@@ -19,8 +19,12 @@ extract of each document rather than the raw file. Sums were cross-checked where
 | Indonesia government yield curve, 1Y-30Y par yields (13 tenors) | `idr_curve_nodes_2026-11-30.csv` | 2026-11-30 close | https://www.bcasekuritas.co.id/api/pdf/fi-daily-notes-1-dec-2026.pdf | 2026-12-08 | PHEI IGSYC table reprinted in BCA Sekuritas FI Daily Notes of 1 Dec 2026 (series FR59 ... FR102) | secondary reprint of a primary (PHEI) curve |
 | IDR short-end nodes: SRBI 3M 6.48% (2026-11-30) and SRBI 6M 6.67833% (2026-11-20) | `idr_curve_nodes_2026-11-30.csv` | 2026-11-30 / 2026-11-20 | https://www.bi.go.id/id/fungsi-utama/moneter/indonia-jibor/default.aspx ; https://www.bi.go.id/en/publikasi/lelang/operasi-moneter/Pages/Auction-Result-Announcement-of-Bank-Indonesia-Rupiah-Securities,-November-20th-2026.aspx | 2026-12-08 | repo/SRBI yield table row 30 Nov 2026; SRBI auction result 20 Nov 2026 (182-day series) | primary (BI), used as **money-market proxies** for the 3M and 6M nodes |
 | IndONIA at 2026-11-30 | not retrieved | n/a | https://www.bi.go.id/id/fungsi-utama/moneter/indonia-jibor/default.aspx | 2026-12-08 | page showed no 30 Nov fixing | gap (not needed by the engine) |
+| C1. BRI loans by repricing type (micro, retail, corporate): floating <3M / 3M-1Y / >1Y and fixed; fixed share of conventional loans 51.17% (derived: 810,381,102 / 1,583,765,970 IDR mn) | `case_calibration_sources.json` | 2026-09-30 (limited review) | https://www.ir-bri.com/misc/QR/2026/Q3-2026.pdf | 2026-12-08 | Note 39, 4.a interest rate risk, printed p.342; cross-check 30 Jun 2026 51.40% | primary |
+| C2. BI tightening cycle 2022-23: BI7DRR +225 bp, 3.50% to 5.75% | `case_calibration_sources.json` | 2023-01-19 | https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_251323.aspx | 2026-12-08 | Release No.25/13/DKom: "225bps since August 2022 to 5.75%" | primary |
 
 Synthetic data: contract-level books (`portfolio.py`) are generated with `numpy.random.default_rng(20261130)` and scaled
 so that aggregates equal the sourced BCA figures above (tested to 0.01%). The fictional bank "Bank Nusantara Sejahtera"
-used in Post 2 is a fictional scaling of the same disclosure; see docs/DECISIONS.md. There is no file with
+used in Post 2 is a fictional scaling of the same disclosure. Its fixed-loan share is BRI's (C1) and its hike is
+BI's 2022-23 cycle (C2); the scale, swap target, conversion fraction and concession are design assumptions listed in
+docs/DECISIONS.md. There is no file with
 `illustrative` in its name because no market or bank figure is replaced by a placeholder.

@@ -41,10 +41,11 @@ def test_worst_is_max_of_combined_loss(summary):
 
 
 def test_case_mitigants_reduce_risk(summary):
-    c = summary["case_40bps"]
+    c = summary["case_study"]
     assert c["before"]["nim_change_bps"] < c["after_irs"]["nim_change_bps"] < 0
     assert c["after_both"]["worst_loss_pct_tier1"] < c["before"]["worst_loss_pct_tier1"]
-    assert -45 < c["before"]["nim_change_bps"] < -35
+    assert -38 < c["before"]["nim_change_bps"] < -30
+    assert c["before"]["worst_loss_pct_tier1"] < 0.15  # close to, but inside, the outlier line
     assert {15.0, 20.0} <= {g["tenor_years"] for g in c["irs_tenor_grid"]}
     assert c["irs_choice"]["tenor_years"] < 20.0  # optimum is interior to the grid
 
@@ -65,7 +66,7 @@ def test_usd_signs_agree_with_disclosure(summary):
 
 
 def test_hedge_total_is_in_summary(summary):
-    c = summary["case_40bps"]
+    c = summary["case_study"]
     want = (
         c["irs_choice"]["carry_cost_idr_bn_per_year"]
         + c["conversion"]["concession_cost_idr_bn_per_year"]
@@ -105,3 +106,12 @@ def test_fitted_file_reproduces_recorded_losses(inputs):
     got = model_losses(inputs, "IDR", x)
     want = np.array([r["fitted_loss_positive_idr_bn"] for r in f["rows"]])
     assert got == pytest.approx(want, rel=1e-6, abs=1e-3)
+
+
+def test_case_parameters_are_sourced():
+    from alm_irrbb.case_study import CASE, sourced_parameters
+
+    p = sourced_parameters()
+    assert p["fixed_loan_share"] == pytest.approx(810_381_102 / 1_583_765_970)
+    assert p["hike_dec"] == pytest.approx(0.0225)
+    assert CASE["fixed_loan_share"] == p["fixed_loan_share"] and CASE["hike_dec"] == p["hike_dec"]

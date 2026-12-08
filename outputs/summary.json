@@ -1,7 +1,7 @@
 {
   "project": "alm-irrbb-repricing-engine",
   "as_of": "2026-11-30",
-  "generated_at": "2026-12-08T03:27:33+00:00",
+  "generated_at": "2026-12-08T13:02:12+00:00",
   "units": {
     "idr": "IDR bn",
     "usd": "USD mn",
@@ -1287,14 +1287,12 @@
       ]
     }
   },
-  "case_40bps": {
+  "case_study": {
     "bank": "Bank Nusantara Sejahtera (fictional)",
     "parameters": {
       "name": "Bank Nusantara Sejahtera (fictional)",
       "scale_vs_disclosure": 0.3,
-      "fixed_loan_share": 0.63,
       "casa_to_td_shift": 0.0,
-      "hike_dec": 0.02,
       "irs_target_nii_reduction": 0.5,
       "irs_tenor_grid_years": [
         2.0,
@@ -1306,145 +1304,147 @@
         20.0
       ],
       "conversion_fraction": 0.35,
-      "conversion_concession_dec": 0.0015
+      "conversion_concession_dec": 0.0015,
+      "fixed_loan_share": 0.5116798298172804,
+      "hike_dec": 0.0225
     },
     "tier1_idr_bn": 82520.6217,
-    "hike_bp": 200.0,
+    "hike_bp": 225.0,
     "before": {
-      "nii_hike_idr_bn": -1653.7873195892462,
-      "nim_change_bps": -40.00603687909938,
-      "nii_parallel_up_idr_bn": -3307.5746391784896,
-      "nii_parallel_down_idr_bn": 3307.574639178491,
+      "nii_hike_idr_bn": -1383.754885118692,
+      "nim_change_bps": -33.47380180629381,
+      "nii_parallel_up_idr_bn": -2460.008684655449,
+      "nii_parallel_down_idr_bn": 2460.008684655451,
       "delta_eve_idr_bn": {
-        "parallel_up": -14155.624115973595,
-        "parallel_down": 19734.859529485635,
-        "steepener": -3001.6660331840976,
-        "flattener": 942.6457850751467,
-        "short_up": -6721.966481587384,
-        "short_down": 6979.980074242922
+        "parallel_up": -10920.82115824055,
+        "parallel_down": 15073.845034342725,
+        "steepener": -1637.2520974837244,
+        "flattener": 86.76086235797266,
+        "short_up": -5683.628549344838,
+        "short_down": 5877.94252160826
       },
       "worst_scenario": "parallel_up",
-      "worst_loss_idr_bn": 14155.624115973595,
-      "worst_loss_pct_tier1": 0.17154044436838742,
-      "earning_assets_idr_bn": 413384.44109999936
+      "worst_loss_idr_bn": 10920.82115824055,
+      "worst_loss_pct_tier1": 0.1323405099629848,
+      "earning_assets_idr_bn": 413384.44109999953
     },
     "irs_tenor_grid": [
       {
         "tenor_years": 2.0,
-        "notional_idr_bn": 49615.60421184585,
-        "worst_loss_idr_bn": 11253.259551106195,
-        "nim_change_bps": -20.00301843954969,
-        "carry_cost_idr_bn_per_year": 297.7371255668429
+        "notional_idr_bn": 36901.60633408516,
+        "worst_loss_idr_bn": 8762.187472083315,
+        "nim_change_bps": -16.736900903146925,
+        "carry_cost_idr_bn_per_year": 221.44199135010334
       },
       {
         "tenor_years": 3.0,
-        "notional_idr_bn": 49615.60421184585,
-        "worst_loss_idr_bn": 9978.331630290428,
-        "nim_change_bps": -20.00301843954969,
-        "carry_cost_idr_bn_per_year": 416.81457567526945
+        "notional_idr_bn": 36901.60633408516,
+        "worst_loss_idr_bn": 7813.95981295011,
+        "nim_change_bps": -16.736900903146925,
+        "carry_cost_idr_bn_per_year": 310.0058465519051
       },
       {
         "tenor_years": 5.0,
-        "notional_idr_bn": 49615.60421184585,
-        "worst_loss_idr_bn": 7223.598087115097,
-        "nim_change_bps": -20.00301843954969,
-        "carry_cost_idr_bn_per_year": 577.5691333216545
+        "notional_idr_bn": 36901.60633408516,
+        "worst_loss_idr_bn": 5765.126701263827,
+        "nim_change_bps": -16.736900903146925,
+        "carry_cost_idr_bn_per_year": 429.56705107434436
       },
       {
         "tenor_years": 7.0,
-        "notional_idr_bn": 49615.60421184585,
-        "worst_loss_idr_bn": 5091.496731046413,
-        "nim_change_bps": -20.00301843954969,
-        "carry_cost_idr_bn_per_year": 630.6578298283282
+        "notional_idr_bn": 36901.60633408516,
+        "worst_loss_idr_bn": 4179.37628754141,
+        "nim_change_bps": -16.736900903146925,
+        "carry_cost_idr_bn_per_year": 469.0517698518145
       },
       {
         "tenor_years": 10.0,
-        "notional_idr_bn": 49615.60421184585,
-        "worst_loss_idr_bn": 4598.701064078021,
-        "nim_change_bps": -20.00301843954969,
-        "carry_cost_idr_bn_per_year": 645.0463550497649
+        "notional_idr_bn": 36901.60633408516,
+        "worst_loss_idr_bn": 4104.449865050963,
+        "nim_change_bps": -16.736900903146925,
+        "carry_cost_idr_bn_per_year": 479.7532356887002
       },
       {
         "tenor_years": 15.0,
-        "notional_idr_bn": 49615.60421184585,
-        "worst_loss_idr_bn": 6843.541334344598,
-        "nim_change_bps": -20.00301843954969,
-        "carry_cost_idr_bn_per_year": 646.0386671340013
+        "notional_idr_bn": 36901.60633408516,
+        "worst_loss_idr_bn": 5704.215917800902,
+        "nim_change_bps": -16.736900903146925,
+        "carry_cost_idr_bn_per_year": 480.4912678153816
       },
       {
         "tenor_years": 20.0,
-        "notional_idr_bn": 49615.60421184585,
-        "worst_loss_idr_bn": 9644.823421465,
-        "nim_change_bps": -20.00301843954969,
-        "carry_cost_idr_bn_per_year": 646.0386671340027
+        "notional_idr_bn": 36901.60633408516,
+        "worst_loss_idr_bn": 7787.669509704516,
+        "nim_change_bps": -16.736900903146925,
+        "carry_cost_idr_bn_per_year": 480.4912678153826
       }
     ],
     "irs_choice": {
       "tenor_years": 10.0,
-      "notional_idr_bn": 49615.60421184585,
-      "worst_loss_idr_bn": 4598.701064078021,
-      "nim_change_bps": -20.00301843954969,
-      "carry_cost_idr_bn_per_year": 645.0463550497649
+      "notional_idr_bn": 36901.60633408516,
+      "worst_loss_idr_bn": 4104.449865050963,
+      "nim_change_bps": -16.736900903146925,
+      "carry_cost_idr_bn_per_year": 479.7532356887002
     },
     "after_irs": {
-      "nii_hike_idr_bn": -826.8936597946231,
-      "nim_change_bps": -20.00301843954969,
-      "nii_parallel_up_idr_bn": -1653.7873195892435,
-      "nii_parallel_down_idr_bn": 1653.7873195892453,
+      "nii_hike_idr_bn": -691.8774425593468,
+      "nim_change_bps": -16.736900903146925,
+      "nii_parallel_up_idr_bn": -1230.0043423277225,
+      "nii_parallel_down_idr_bn": 1230.0043423277243,
       "delta_eve_idr_bn": {
-        "parallel_up": -2718.139249098138,
-        "parallel_down": 3617.9395627619233,
-        "steepener": 4027.688021629583,
-        "flattener": -3790.6253127532545,
-        "short_up": -4598.701064078021,
-        "short_down": 4719.00553801225
+        "parallel_up": -2414.1916267851484,
+        "parallel_down": 3086.8855812115944,
+        "steepener": 3590.830080173444,
+        "flattener": -3433.6095835764427,
+        "short_up": -4104.449865050963,
+        "short_down": 4196.34267831844
       },
       "worst_scenario": "short_up",
-      "worst_loss_idr_bn": 4598.701064078021,
-      "worst_loss_pct_tier1": 0.05572790133351626,
-      "earning_assets_idr_bn": 413384.44109999936
+      "worst_loss_idr_bn": 4104.449865050963,
+      "worst_loss_pct_tier1": 0.04973847482599568,
+      "earning_assets_idr_bn": 413384.44109999953
     },
     "after_conversion": {
-      "nii_hike_idr_bn": -954.7379432531849,
-      "nim_change_bps": -23.095642901137392,
-      "nii_parallel_up_idr_bn": -1909.475886506368,
-      "nii_parallel_down_idr_bn": 1909.4758865063689,
+      "nii_hike_idr_bn": -739.7350144305809,
+      "nim_change_bps": -17.8946022366535,
+      "nii_parallel_up_idr_bn": -1315.0844700988066,
+      "nii_parallel_down_idr_bn": 1315.0844700988075,
       "delta_eve_idr_bn": {
-        "parallel_up": -8484.881249741418,
-        "parallel_down": 11708.658346469922,
-        "steepener": -499.7924418147886,
-        "flattener": -577.342040921154,
-        "short_up": -4973.6571178917075,
-        "short_down": 5114.888495880936
+        "parallel_up": -6297.976153841824,
+        "parallel_down": 8588.937762079819,
+        "steepener": 364.3275930102682,
+        "flattener": -1092.8460021030041,
+        "short_up": -4229.2251295199385,
+        "short_down": 4325.273389327049
       },
       "worst_scenario": "parallel_up",
-      "worst_loss_idr_bn": 8484.881249741418,
-      "worst_loss_pct_tier1": 0.10282134422820785,
-      "earning_assets_idr_bn": 413384.44109999936
+      "worst_loss_idr_bn": 6297.976153841824,
+      "worst_loss_pct_tier1": 0.07632002794086831,
+      "earning_assets_idr_bn": 413384.44109999953
     },
     "after_both": {
-      "nii_hike_idr_bn": -127.84428345856176,
-      "nim_change_bps": -3.0926244615876994,
-      "nii_parallel_up_idr_bn": -255.6885669171217,
-      "nii_parallel_down_idr_bn": 255.68856691712267,
+      "nii_hike_idr_bn": -47.857571871235336,
+      "nim_change_bps": -1.1577013335066082,
+      "nii_parallel_up_idr_bn": -85.08012777107999,
+      "nii_parallel_down_idr_bn": 85.08012777108092,
       "delta_eve_idr_bn": {
-        "parallel_up": 2952.6036171340966,
-        "parallel_down": -4408.261620253732,
-        "steepener": 6529.56161299895,
-        "flattener": -5310.613138749497,
-        "short_up": -2850.3917003823444,
-        "short_down": 2853.913959650439
+        "parallel_up": 2208.653377613635,
+        "parallel_down": -3398.0216910511954,
+        "steepener": 5592.409770667495,
+        "flattener": -4613.2164480374195,
+        "short_up": -2650.0464452260057,
+        "short_down": 2643.6735460373457
       },
       "worst_scenario": "flattener",
-      "worst_loss_idr_bn": 5310.613138749497,
-      "worst_loss_pct_tier1": 0.06435498217713376,
-      "earning_assets_idr_bn": 413384.44109999936
+      "worst_loss_idr_bn": 4613.2164480374195,
+      "worst_loss_pct_tier1": 0.05590380141352497,
+      "earning_assets_idr_bn": 413384.44109999953
     },
     "conversion": {
-      "converted_notional_idr_bn": 65101.00996980003,
-      "concession_cost_idr_bn_per_year": 97.65151495470005
+      "converted_notional_idr_bn": 52874.402702032225,
+      "concession_cost_idr_bn_per_year": 79.31160405304834
     },
-    "hedge_cost_total_idr_bn_per_year": 742.6978700044649,
+    "hedge_cost_total_idr_bn_per_year": 559.0648397417485,
     "nmd_behaviour_used": {
       "core_fraction": 0.3647361338489735,
       "avg_mat_fraction": 0.756803647047176
@@ -1457,6 +1457,6 @@
       "short_up",
       "short_down"
     ],
-    "book_total_notional_idr": 765195.0995999984
+    "book_total_notional_idr": 765195.0996000017
   }
 }

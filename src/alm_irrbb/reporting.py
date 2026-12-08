@@ -132,7 +132,7 @@ def fig_reported_vs_model(summary: dict) -> go.Figure:
 
 
 def fig_mitigants(summary: dict) -> go.Figure:
-    case = summary["case_40bps"]
+    case = summary["case_study"]
     labels = ["Before", "Pay-fixed IRS", "Loan conversion", "Both"]
     keys = ["before", "after_irs", "after_conversion", "after_both"]
     fig = make_subplots(

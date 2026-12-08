@@ -1,10 +1,17 @@
 """Post 2 case: a fictional fixed-loan-heavy bank under a rate hike, with two mitigants.
 
-Every parameter below is a property of the fictional Bank Nusantara Sejahtera, not a real-world
-figure. Only the scale and the structure of the book are derived from the BCA disclosure.
+Sourced (data/raw/case_calibration_sources.json, SOURCES.md rows C1-C2):
+- fixed-rate share of loans: BRI, 30 Sep 2026 (the highest of the large Indonesian banks that
+  publish the floating/fixed split; same definition as the BCA share);
+- hike size: Bank Indonesia's 2022-23 tightening cycle, +225 bp.
+The scale and book structure come from the BCA disclosure. The case-bank scale, the swap target,
+the conversion fraction and the concession are labelled design assumptions (DESIGN_ASSUMPTIONS).
 """
 
 from __future__ import annotations
+
+import json
+from pathlib import Path
 
 import pandas as pd
 
@@ -17,16 +24,34 @@ from .nii import delta_nii_12m
 from .params import SCENARIOS, SHOCK_SIZES
 from .portfolio import generate_book
 
-CASE = {
-    "name": "Bank Nusantara Sejahtera (fictional)",
+RAW_SOURCES = Path(__file__).resolve().parents[2] / "data" / "raw" / "case_calibration_sources.json"
+
+DESIGN_ASSUMPTIONS = {
     "scale_vs_disclosure": 0.30,
-    "fixed_loan_share": 0.63,
     "casa_to_td_shift": 0.0,
-    "hike_dec": 0.02,
     "irs_target_nii_reduction": 0.50,
     "irs_tenor_grid_years": (2.0, 3.0, 5.0, 7.0, 10.0, 15.0, 20.0),
     "conversion_fraction": 0.35,
     "conversion_concession_dec": 0.0015,
+}
+
+
+def sourced_parameters(path: Path = RAW_SOURCES) -> dict:
+    """Fixed-loan share (BRI, 30 Sep 2026) and hike size (BI 2022-23 cycle) from raw sources."""
+    src = json.loads(path.read_text())
+    rows = src["bri_loans_by_repricing_2026_09_30"]["rows"].values()
+    fixed = sum(r[3] for r in rows)
+    total = sum(sum(r) for r in rows)
+    return {
+        "fixed_loan_share": fixed / total,
+        "hike_dec": src["bi_tightening_cycle_2022_23"]["cumulative_bps"] / 1e4,
+    }
+
+
+CASE = {
+    "name": "Bank Nusantara Sejahtera (fictional)",
+    **DESIGN_ASSUMPTIONS,
+    **sourced_parameters(),
 }
 
 

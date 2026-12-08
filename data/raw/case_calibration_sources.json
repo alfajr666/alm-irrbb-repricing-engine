@@ -1,0 +1,21 @@
+{
+  "_provenance": "Sourced inputs for the post 2 case (fictional Bank Nusantara Sejahtera). See SOURCES.md rows C1-C2. Amounts in IDR million as printed.",
+  "bri_loans_by_repricing_2026_09_30": {
+    "source": "PT Bank Rakyat Indonesia (Persero) Tbk, interim consolidated financial statements 30 Sep 2026, Note 39 (risk management), 4.a interest rate risk, printed page 342",
+    "url": "https://www.ir-bri.com/misc/QR/2026/Q3-2026.pdf",
+    "columns": ["floating_lt_3m", "floating_3m_1y", "floating_gt_1y", "fixed"],
+    "rows": {
+      "micro": [883, 2683, 5465, 640363483],
+      "retail": [49019386, 133473896, 193378291, 170017619],
+      "corporate": [47255074, 103304301, 246944889, 0]
+    },
+    "excluded": "Sharia loans (IDR 59,450,270 mn, no floating/fixed split), as in the BCA fixed-share definition"
+  },
+  "bi_tightening_cycle_2022_23": {
+    "source": "Bank Indonesia news release No.25/13/DKom, 19 Jan 2023: 'raising the BI 7-Day Reverse Repo Rate (BI7DRR) 225bps since August 2022 to 5.75%'",
+    "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_251323.aspx",
+    "from_pct": 3.50,
+    "to_pct": 5.75,
+    "cumulative_bps": 225
+  }
+}

@@ -313,5 +313,5 @@ def build_summary(inputs: Inputs) -> dict:
         "calibration": calibration,
         "reported_vs_model": reported_vs_model,
         "sensitivities": sens,
-        "case_40bps": run_case(inputs),
+        "case_study": run_case(inputs),
     }
