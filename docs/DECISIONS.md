@@ -12,6 +12,6 @@
 10. **NII.** Core NMD does not reprice within 12 months; non-core NMD reprices fully. BCA's NII table uses the same loss-positive convention as its EVE table. The uncalibrated IDR dNII was about 7 times BCA's magnitude with the opposite sign because core deposits at the caps do not reprice; the fitted core share resolves it (see METHODOLOGY).
 11. **Fictional bank (Post 2).** Scale 0.30 of the BCA disclosure; funding mix as in the disclosure with the fitted rupiah NMD behaviour; fixed-loan share 63%; the 200 bp hike is a what-if, not a regulatory scenario. The 63% share was chosen by scanning for a NIM compression near 40 bp. Mitigant parameters (conversion fraction 35%, 15 bp concession) are fictional. IRS tenor grid 2-20 years; the best tenor (10 years) is interior to the grid. Floors renegotiation is not modelled.
 12. **NIM** in the case = 12-month dNII divided by IDR earning assets before mitigants.
-13. **Python version.** numpy 2.5.3 and scipy 1.18.1 require Python 3.12 or later, so `requires-python` is >=3.12 (spec amendment); CI runs 3.12 and 3.13.
+13. **Python version.** numpy 2.5.3 and scipy 1.18.1 require Python 3.12 or later, so `requires-python` is >=3.12 (spec amendment).
 14. **IDR curve.** PHEI IGSYC 1Y-30Y par yields at 2026-11-30 plus SRBI 3M/6M proxies replace the earlier 2026-12-07 secondary snapshot; the cutoff-shift sensitivity was removed.
 15. **Optional PNG export** uses kaleido; HTML is always written.
